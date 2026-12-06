@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the vehicle catalog in a shared browser-safe data module so vehicle cards, detail pages, performance views, and booking choices use the same source.
+- Keep booking validation in a shared schema and persist requests only through its validated server function; public visitors must not read private submissions.
+- Use the root route for the shared shell and separate leaf routes for collection details and editorial destinations so navigation and page metadata remain coherent.
+- Keep contact and social configuration in a shared module; activate social links only when a valid HTTPS URL is supplied so demo profiles never become fabricated destinations.
